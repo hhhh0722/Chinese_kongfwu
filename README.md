@@ -1,1 +1,2 @@
-# Chinese_kongfwu
+# Chinese_kongfu
+##此仓库旨在C++中使用中文编程，但只有部分关键字，有些需自行补充
